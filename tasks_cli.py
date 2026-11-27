@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/Users/zackakil/Documents/my-tasks/.venv/bin/python3
 import sys
 import os
 import json
